@@ -1,6 +1,6 @@
 module github.com/jastbytes/gardenctl-tui
 
-go 1.26.9
+go 1.26.11
 
 require (
 	github.com/atotto/clipboard v0.1.4
