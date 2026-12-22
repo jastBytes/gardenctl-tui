@@ -31,7 +31,7 @@ categories:
       label: 'minor'
   - type: 'version-resolver'
     semver-increment: 'patch'
-change-template: '- $TITLE (#$NUMBER) $AUTHORS'
+change-template: '- $CHANGE_TITLE ($CHANGE_REFERENCE) $CHANGE_AUTHORS'
 # Add # and @ to prevent mentions. Add ` to prevent code blocks.
 change-title-escapes: '\<*_&'
 template: |
